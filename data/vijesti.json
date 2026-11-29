@@ -1,7 +1,12 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-11-28T18:24Z",
+ "azurirano": "2026-11-29T16:28Z",
  "stavke": [
+  {
+   "naslov": "Igramo GTA 6 Story (EP10): Policija nas traži MRTVE ili MRTVE",
+   "link": "https://www.hcl.hr/video/igramo-gta-6-story-ep10-policija-nas-trazi-mrtve-mrtve-245305/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "Vikend je – što igrate?",
    "link": "https://www.hcl.hr/vijest/vikend-je-sto-igrate-28-11-2026-245285/",
@@ -45,11 +50,6 @@
   {
    "naslov": "Otkriveni su PC zahtjevi za Exodus, evo što će vam trebati za nasljednika Mass Effecta",
    "link": "https://www.hcl.hr/vijest/otkriveni-pc-zahtjevi-exodus-evo-sto-ce-vam-trebati-nasljednika-mass-effecta-245254/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Igramo GTA 6 Story (EP9): Napali nas Balkanci pa selimo za Vice City",
-   "link": "https://www.hcl.hr/video/igramo-gta-6-story-ep9-napali-nas-balkanci-pa-selimo-vice-city-245251/",
    "izvor": "HCL"
   }
  ]
