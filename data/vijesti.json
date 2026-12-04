@@ -1,7 +1,12 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-12-04T14:04Z",
+ "azurirano": "2026-12-04T21:58Z",
  "stavke": [
+  {
+   "naslov": "Najavljena je nova Thief igra, ali potpuno drugačijeg žanra i izvedbe",
+   "link": "https://www.hcl.hr/vijest/najavljena-je-nova-thief-igra-ali-potpuno-drugacijeg-zanra-i-izvedbe-245515/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "Broken Sword – The Smoking Mirror: Reforged rezervirao je izlazak u prvom mjesecu 2027.",
    "link": "https://www.hcl.hr/vijest/broken-sword-the-smoking-mirror-reforged-rezervirao-je-izlazak-u-prvom-mjesecu-2027-245513/",
@@ -45,11 +50,6 @@
   {
    "naslov": "Stara pucačina Alien Trilogy dobit će svoj remaster",
    "link": "https://www.hcl.hr/vijest/stara-pucacina-alien-trilogy-dobit-ce-svoj-remaster-245486/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Najavljen je Dispatch: Season 2, nastavlja priču igre iz 2025.",
-   "link": "https://www.hcl.hr/vijest/najavljen-dispatch-season-2-nastavlja-pricu-igre-iz-2025-245483/",
    "izvor": "HCL"
   }
  ]
