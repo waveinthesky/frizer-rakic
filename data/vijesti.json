@@ -1,7 +1,12 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-12-07T23:59Z",
+ "azurirano": "2026-12-08T10:49Z",
  "stavke": [
+  {
+   "naslov": "Stiže nastavak zombi pucačine Back 4 Blood, iz nekog razloga",
+   "link": "https://www.hcl.hr/vijest/stize-nastavak-zombi-pucacine-back-4-blood-iz-nekog-razloga-245560/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "AI mod eliminirao trzanje Oblivion Remastereda koje se developer nije udostojio popraviti",
    "link": "https://www.hcl.hr/vijest/ai-mod-eliminirao-trzanje-oblivion-remastereda-koje-se-developer-nije-udostojio-popraviti-245554/",
@@ -45,11 +50,6 @@
   {
    "naslov": "Giants: Citizen Kabuto – jedan je planet premalen za tri rase",
    "link": "https://www.hcl.hr/vijest/giants-citizen-kabuto-245534/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Gran Turismo 7 postao je najprodavanija igra u 30 godina svog serijala",
-   "link": "https://www.hcl.hr/vijest/gran-turismo-7-postao-najprodavanija-igra-245532/",
    "izvor": "HCL"
   }
  ]
