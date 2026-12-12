@@ -1,7 +1,12 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-12-11T21:20Z",
+ "azurirano": "2026-12-12T11:28Z",
  "stavke": [
+  {
+   "naslov": "Besplatno se dijeli Ubisoftova “AAAA” igra Skull & Bones",
+   "link": "https://www.hcl.hr/vijest/besplatno-se-dijeli-ubisoftova-aaaa-igra-skull-bones-247271/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "Čupao sam mrkvice u Quadrillion Carrots i sad ne mogu prestat",
    "link": "https://www.hcl.hr/video/cupao-sam-mrkvice-u-quadrillion-carrots-i-sad-ne-mogu-prestat-247262/",
@@ -45,11 +50,6 @@
   {
    "naslov": "Judas će nas proglasiti izdajicom 2027. godine, valjda",
    "link": "https://www.hcl.hr/vijest/judas-ce-nas-proglasiti-izdajicom-2027-godine-valjda-247216/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Exodus se od danas može isprobati u demo verziji, izgleda sve bolje i bolje",
-   "link": "https://www.hcl.hr/vijest/exodus-se-od-danas-moze-isprobati-u-demo-verziji-izgleda-sve-bolje-i-bolje-247211/",
    "izvor": "HCL"
   }
  ]
