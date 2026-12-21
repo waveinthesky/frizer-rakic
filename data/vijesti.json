@@ -1,7 +1,17 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-12-19T16:55Z",
+ "azurirano": "2026-12-21T08:45Z",
  "stavke": [
+  {
+   "naslov": "Epic Games razvija svoje igre koristeći AI, no zabranjuje da drugi treniraju AI njihovim igrama",
+   "link": "https://www.hcl.hr/vijest/epic-games-razvija-svoje-igre-koristeci-ai-no-zabranjuje-da-drugi-treniraju-ai-njihovim-igrama-247993/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "Preminuo je Lance Henriksen, poznati glumac koji je glumio u brojnim igrama",
+   "link": "https://www.hcl.hr/vijest/preminuo-je-lance-henriksen-poznati-glumac-koji-je-glumio-u-brojnim-igrama-247991/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "Igramo Quadrillion Carrots (EP5): Naljutio sam mrkve pa su zvale šefa",
    "link": "https://www.hcl.hr/video/igramo-quadrillion-carrots-ep5-naljutio-sam-mrkve-pa-su-zvale-sefa-247929/",
@@ -40,16 +50,6 @@
   {
    "naslov": "Kupili ste laptop s GeForce RTX 50 GPU-om, instalirali igre i to je to? Niste još gotovi",
    "link": "https://www.hcl.hr/hardver-i-softver-teme/kupili-ste-laptop-s-geforce-rtx-50-gpu-om-instalirali-igre-i-to-je-to-niste-jos-gotovi-247857/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Što se dogodilo gamingu u 2026.?",
-   "link": "https://www.hcl.hr/game-special/sto-se-dogodilo-gamingu-u-2026-247852/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "James Bond će se vratiti, potvrđen je nastavak igre 007 First Light",
-   "link": "https://www.hcl.hr/vijest/james-bond-ce-se-vratiti-potvrden-je-nastavak-igre-007-first-light-247850/",
    "izvor": "HCL"
   }
  ]
