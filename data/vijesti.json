@@ -1,55 +1,55 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-12-21T08:45Z",
+ "azurirano": "2026-12-21T18:51Z",
  "stavke": [
+  {
+   "naslov": "Igramo glupe božićne igre: Wish Impossible – ova je zapravo DOBRA!?",
+   "link": "https://www.hcl.hr/video/igramo-glupe-bozicne-igre-wish-impossible-ova-je-zapravo-dobra-248013/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "Nova James Bond igra neće imati veze s novim James Bondom",
+   "link": "https://www.hcl.hr/vijest/nova-james-bond-igra-nece-imati-veze-s-novim-james-bondom-248010/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "SIMmark predstavlja novu Digital Motorsport platformu koja objedinjuje svijet virtualnog utrkivanja",
+   "link": "https://www.hcl.hr/vijest/simmark-predstavlja-novu-digital-motorsport-platformu-koja-objedinjuje-svijet-virtualnog-utrkivanja-248007/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "Gasi se Destiny Rising, izgleda da nije bio jači od sudbine",
+   "link": "https://www.hcl.hr/vijest/gasi-se-destiny-rising-izgleda-da-nije-bio-jaci-od-sudbine-248006/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "Nakon osam godina mogao bi se vratiti slavni serijal: “Legenda nikad neće umrijeti”",
+   "link": "https://www.hcl.hr/vijest/nakon-osam-godina-mogao-bi-se-vratiti-slavni-serijal-legenda-nikad-nece-umrijeti-248001/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "Američki sud kaže da Sony nije dužan vratiti novac onima koji su PlayStation 5 platili skuplje nego su trebali",
+   "link": "https://www.hcl.hr/vijest/americki-sud-kaze-da-sony-nije-duzan-vratiti-novac-onima-koji-su-playstation-5-platili-skuplje-nego-su-trebali-247999/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "Nekoć najljepša PlayStation ekskluziva neslužbeno je pretvorena u pravu PC pucačinu",
+   "link": "https://www.hcl.hr/vijest/nekoc-najljepsa-playstation-ekskluziva-nesluzbeno-je-pretvorena-u-pravu-pc-pucacinu-247997/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "U The Witcher 4 neće biti “Gaga, u-la-la” i sličnih stihova",
+   "link": "https://www.hcl.hr/vijest/u-the-witcher-4-nece-biti-gaga-u-la-la-i-slicnih-stihova-247995/",
+   "izvor": "HCL"
+  },
+  {
+   "naslov": "Lost Planet: Extreme Condition – debeli minus",
+   "link": "https://www.hcl.hr/vijest/gaming-kalendar-lost-planet-extreme-condition-2007-115982/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "Epic Games razvija svoje igre koristeći AI, no zabranjuje da drugi treniraju AI njihovim igrama",
    "link": "https://www.hcl.hr/vijest/epic-games-razvija-svoje-igre-koristeci-ai-no-zabranjuje-da-drugi-treniraju-ai-njihovim-igrama-247993/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Preminuo je Lance Henriksen, poznati glumac koji je glumio u brojnim igrama",
-   "link": "https://www.hcl.hr/vijest/preminuo-je-lance-henriksen-poznati-glumac-koji-je-glumio-u-brojnim-igrama-247991/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Igramo Quadrillion Carrots (EP5): Naljutio sam mrkve pa su zvale šefa",
-   "link": "https://www.hcl.hr/video/igramo-quadrillion-carrots-ep5-naljutio-sam-mrkve-pa-su-zvale-sefa-247929/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Vikend je – što igrate?",
-   "link": "https://www.hcl.hr/vijest/vikend-je-sto-igrate-19-12-2026-247914/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Uskoro stiže prvi trailer za film The Legend of Zelda",
-   "link": "https://www.hcl.hr/vijest/uskoro-stize-prvi-trailer-za-film-the-legend-of-zelda-247910/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Dobar ti je PC, ali može li pokrenuti Crysis RTX Remix Path Tracing Mod?",
-   "link": "https://www.hcl.hr/vijest/dobar-ti-je-pc-ali-moze-li-pokrenuti-crysis-rtx-remix-path-tracing-mod-247906/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Call of Duty: Modern Warfare 4 je besplatan za igranje ovog vikenda",
-   "link": "https://www.hcl.hr/vijest/call-of-duty-modern-warfare-4-je-besplatan-za-igranje-ovog-vikenda-247902/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Xbox najavio nove adaptacije svojih franšiza: Warcraft dobiva TV seriju",
-   "link": "https://www.hcl.hr/vijest/xbox-najavio-nove-adaptacije-svojih-fransiza-warcraft-dobiva-tv-seriju-247899/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Assetto Corsa – talijanska auto romantika",
-   "link": "https://www.hcl.hr/vijest/assetto-corsa-talijanska-auto-romantika-223585/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Kupili ste laptop s GeForce RTX 50 GPU-om, instalirali igre i to je to? Niste još gotovi",
-   "link": "https://www.hcl.hr/hardver-i-softver-teme/kupili-ste-laptop-s-geforce-rtx-50-gpu-om-instalirali-igre-i-to-je-to-niste-jos-gotovi-247857/",
    "izvor": "HCL"
   }
  ]
