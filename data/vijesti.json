@@ -1,7 +1,12 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-12-22T15:46Z",
+ "azurirano": "2026-12-22T21:24Z",
  "stavke": [
+  {
+   "naslov": "Najbolje igre 2026. godine",
+   "link": "https://www.hcl.hr/zlatni-dabar/najbolje-igre-2026-godine-248015/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "Igramo Quadrillion Carrots (EP6): Dosegao sam svoju finalnu formu",
    "link": "https://www.hcl.hr/video/igramo-quadrillion-carrots-ep6-dosegao-sam-svoju-finalnu-formu-248047/",
@@ -45,11 +50,6 @@
   {
    "naslov": "SIMmark predstavlja novu Digital Motorsport platformu koja objedinjuje svijet virtualnog utrkivanja",
    "link": "https://www.hcl.hr/vijest/simmark-predstavlja-novu-digital-motorsport-platformu-koja-objedinjuje-svijet-virtualnog-utrkivanja-248007/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Gasi se Destiny Rising, izgleda da nije bio jači od sudbine",
-   "link": "https://www.hcl.hr/vijest/gasi-se-destiny-rising-izgleda-da-nije-bio-jaci-od-sudbine-248006/",
    "izvor": "HCL"
   }
  ]
