@@ -1,7 +1,12 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-12-24T21:27Z",
+ "azurirano": "2026-12-25T21:32Z",
  "stavke": [
+  {
+   "naslov": "Sretan vam Božić, gameri!",
+   "link": "https://www.hcl.hr/vijest/sretan-vam-bozic-gameri-248087/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "Besplatno se dijeli najbolja indie igra iz 2023. godine",
    "link": "https://www.hcl.hr/vijest/besplatno-se-dijeli-najbolja-indie-igra-iz-2023-godine-248079/",
@@ -45,11 +50,6 @@
   {
    "naslov": "Najbolje igre 2026. godine",
    "link": "https://www.hcl.hr/zlatni-dabar/najbolje-igre-2026-godine-248015/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Igramo Quadrillion Carrots (EP6): Dosegao sam svoju finalnu formu",
-   "link": "https://www.hcl.hr/video/igramo-quadrillion-carrots-ep6-dosegao-sam-svoju-finalnu-formu-248047/",
    "izvor": "HCL"
   }
  ]
