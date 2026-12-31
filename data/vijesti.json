@@ -1,7 +1,12 @@
 {
  "izvor": "HCL.hr",
- "azurirano": "2026-12-30T22:24Z",
+ "azurirano": "2026-12-31T10:36Z",
  "stavke": [
+  {
+   "naslov": "Path of Exile 2",
+   "link": "https://www.hcl.hr/recenzija/path-of-exile-2-248168/",
+   "izvor": "HCL"
+  },
   {
    "naslov": "PlayStation Plus kreće u 2027. uz više igara nego inače",
    "link": "https://www.hcl.hr/vijest/playstation-plus-krece-u-2027-uz-vise-igara-nego-inace-248176/",
@@ -45,11 +50,6 @@
   {
    "naslov": "Sony potvrdio: osobne informacije korisnika PlayStationa koriste se za treniranje AI modela",
    "link": "https://www.hcl.hr/vijest/sony-potvrdio-osobne-informacije-korisnika-playstationa-koriste-se-za-treniranje-ai-modela-248141/",
-   "izvor": "HCL"
-  },
-  {
-   "naslov": "Sjećate se ovog wallpapera? Evo kako izgleda “moderna verzija”",
-   "link": "https://www.hcl.hr/vijest/sjecate-se-ovog-wallpapera-evo-kako-izgleda-moderna-verzija-248136/",
    "izvor": "HCL"
   }
  ]
